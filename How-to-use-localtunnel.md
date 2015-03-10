@@ -3,4 +3,6 @@
 Собственно, можно делать так.
 
 1) Установить npm http://shapeshed.com/setting-up-nodejs-and-npm-on-mac-osx/ ( у меня mac, собственно об npm есть тут https://www.npmjs.com/package/npm) ( легче будет его поставить, если есть соответствующий пакетный менеджер)
+
+
 2) Затем установить сам localtunnel http://localtunnel.me.
